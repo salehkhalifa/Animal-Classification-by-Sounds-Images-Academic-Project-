@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 from fuzzy_logic import *
 
 
-dataset_path = r"path\animals-images" # animals images path in device
+dataset_path = r"path\animals-images" # path is a path of animals images on device
 
 img_height = 180
 img_width = 180
